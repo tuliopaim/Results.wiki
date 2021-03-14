@@ -1,4 +1,4 @@
-# Usage Wiki
+# How to use
 
 - [Constructors, Static Methods and Structure](#constructors)
   - [Constructors](#c.constructors)
