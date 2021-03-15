@@ -191,8 +191,8 @@ var paginated = new PaginatedResult<int>(
     message: "A 100 itens list in pages of 3 itens");
 ```
 
-> For example: \
-> 10 itens list to paginate in pages of 3 case will produce 4 lists,
+> About PageSize: \
+> 10 itens list to paginate in pages of 3 will produce 4 lists,
 > the last with only one item, but PageSize of 3:
 
 ```
