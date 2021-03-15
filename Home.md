@@ -52,7 +52,7 @@ public static Result Error(Exception exception);
 ### <a name="exceptions"></a>Working with Exceptions
 
 #### <a name="e.use"></a>Use Case
-You can create an error result based on a Exception:
+You can create an error result based on an exception:
 
 ``` csharp
 try
